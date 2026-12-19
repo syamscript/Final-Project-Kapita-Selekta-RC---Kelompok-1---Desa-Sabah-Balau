@@ -19,9 +19,9 @@
 
 | Folder | Isi |
 |---|---|
-| `01-Laporan-Akhir/` | Laporan akhir sesuai Template Laporan Akhir Proyek SDGs Desa (docx dan PDF) |
+| `01-Laporan-Akhir/` | Laporan akhir sesuai Template Laporan Akhir Proyek SDGs Desa (docx) |
 | `02-Artikel-Ilmiah-Bukti-Submit-LoA/` | Artikel ilmiah, bukti submit JATISI dan JurnalPost, serta LoA |
-| `03-Produk-dan-User-Guide/` | Kode sumber produk website (`produk/`) dan User Guide |
+| `03-Produk-dan-User-Guide/` | Kode sumber produk website (ZIP) dan User Guide |
 | `04-BAST/` | Berita Acara Serah Terima (BAST) yang ditandatangani mitra desa |
 | `05-Dokumen-Izin-dan-Etika/` | Surat pengajuan ke desa dan surat pernyataan bersama publikasi kegiatan |
 | `06-Slide-Presentasi-Akhir/` | Slide presentasi akhir |
